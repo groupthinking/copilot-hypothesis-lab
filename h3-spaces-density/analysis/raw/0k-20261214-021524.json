@@ -1,0 +1,67 @@
+[
+  {
+    "space": "0k",
+    "trial": 1,
+    "timestamp": "2026-12-14T02:15:24.307640Z",
+    "status": "scheduled",
+    "metrics": {
+      "tests_pass": null,
+      "lint_clean": null,
+      "review_approval": null,
+      "human_score": null,
+      "composite_quality": null
+    }
+  },
+  {
+    "space": "0k",
+    "trial": 2,
+    "timestamp": "2026-12-14T02:15:24.307647Z",
+    "status": "scheduled",
+    "metrics": {
+      "tests_pass": null,
+      "lint_clean": null,
+      "review_approval": null,
+      "human_score": null,
+      "composite_quality": null
+    }
+  },
+  {
+    "space": "0k",
+    "trial": 3,
+    "timestamp": "2026-12-14T02:15:24.307649Z",
+    "status": "scheduled",
+    "metrics": {
+      "tests_pass": null,
+      "lint_clean": null,
+      "review_approval": null,
+      "human_score": null,
+      "composite_quality": null
+    }
+  },
+  {
+    "space": "0k",
+    "trial": 4,
+    "timestamp": "2026-12-14T02:15:24.307650Z",
+    "status": "scheduled",
+    "metrics": {
+      "tests_pass": null,
+      "lint_clean": null,
+      "review_approval": null,
+      "human_score": null,
+      "composite_quality": null
+    }
+  },
+  {
+    "space": "0k",
+    "trial": 5,
+    "timestamp": "2026-12-14T02:15:24.307651Z",
+    "status": "scheduled",
+    "metrics": {
+      "tests_pass": null,
+      "lint_clean": null,
+      "review_approval": null,
+      "human_score": null,
+      "composite_quality": null
+    }
+  }
+]
